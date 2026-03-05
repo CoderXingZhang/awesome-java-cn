@@ -1,4 +1,4 @@
-# Java资源大全中文版
+<h1 id="awesome-java-cn">Java资源大全中文版</h1>
 
 我想很多程序员应该记得 GitHub 上有一个 Awesome - XXX 系列的资源整理。[awesome-java](https://github.com/akullpp/awesome-java) 就是 akullpp 发起维护的 Java 资源列表，内容包括：构建工具、数据库、框架、模板、安全、代码分析、日志、第三方库、书籍、Java 站点等等。伯乐在线已经把 awesome-java 资源列表翻成中文后发布于 [ImportNew](http://www.importnew.com/14429.html)。
 
@@ -651,9 +651,9 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 * Java Posse：Discontinued as of 02/2015.[官网](http://www.javaposse.com/)
 
 <h3 id="weibo-weixin">微博、微信公众号</h3>
-* ImportNew：是最受欢迎的、专注Java技术分享的微信公众号。专注Java技术分享，包括Java基础技术、进阶技能、架构设计和Java技术领域动态等。 
-<br>![](http://ww2.sinaimg.cn/small/63918611gw1epb2c7rv2uj20460463ym.jpg)
 * ImportNew 微博：[@ImportNew](http://weibo.com/importnew)
+* ImportNew：最受欢迎的、专注 Java 技术分享的微信公众号，内容覆盖 Java 基础技术、进阶技能、架构设计和 Java 领域动态。
+<br><img src="http://ww2.sinaimg.cn/small/63918611gw1epb2c7rv2uj20460463ym.jpg" width="150" height="150" alt="ImportNew 微信公众号二维码">
 
 <h3 id="twitter">Twitter</h3>
 * [Adam Bien](https://twitter.com/AdamBien/)：自由职业者、作家、JavaONE明星演讲者、顾问、Java Champion。
@@ -678,11 +678,6 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 * [Stephen Colebourne](https://twitter.com/jodastephen)： Java Champion、演讲者。
 * [Tim Boudreau](https://twitter.com/kablosna)：作家、NetBeans大牛。
 * [Trisha Gee](https://twitter.com/trisha_gee)：Java Champion、演讲者。
-
-<h3 id="weibo-weixin">微博、微信公众号</h3>
-* ImportNew 微博：[@ImportNew](http://weibo.com/importnew)
-* ImportNew：最受欢迎的、专注Java技术分享的微信公众号。专注Java技术分享，包括Java基础技术、进阶技能、架构设计和Java技术领域动态等。
-<br><img src="http://ww2.sinaimg.cn/small/63918611gw1epb2c7rv2uj20460463ym.jpg" width=150 height=150>
 
 <h3 id="websites">知名网站</h3>
 *值得关注的Java技术站点。*
